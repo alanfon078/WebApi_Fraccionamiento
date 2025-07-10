@@ -1,0 +1,6 @@
+@WebApiSCAR_HostAddress = http://localhost:7199
+
+GET {{WebApiSCAR_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

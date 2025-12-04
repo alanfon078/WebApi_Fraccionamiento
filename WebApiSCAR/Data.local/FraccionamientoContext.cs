@@ -1,5 +1,5 @@
 ﻿using Microsoft.EntityFrameworkCore;
-
+// Creacion del contexto de la base de datos
 namespace WebApiSCAR.Models
 {
     public class FraccionamientoContext : DbContext

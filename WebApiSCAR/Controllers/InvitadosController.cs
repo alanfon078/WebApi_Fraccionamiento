@@ -9,6 +9,10 @@ using WebApiSCAR.Models;
 
 namespace WebApiSCAR.Controllers
 {
+    /// <summary>
+    /// Controller para gestionar las operaciones CRUD de los invitados.
+    /// Se puede acceder a este controlador mediante la ruta "api/Invitados".
+    /// </summary>
     [Route("api/[controller]")]
     [ApiController]
     public class InvitadosController : ControllerBase

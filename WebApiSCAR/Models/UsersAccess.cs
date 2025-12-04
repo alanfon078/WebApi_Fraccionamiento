@@ -3,6 +3,9 @@ using System.ComponentModel.DataAnnotations.Schema;
 
 namespace WebApiSCAR.Models
 {
+    /// <summary>
+    /// Clase que representa un usuario del sistema.
+    /// </summary>
     public class User
     {
         public int Id { get; set; }
@@ -11,6 +14,9 @@ namespace WebApiSCAR.Models
         public Residente? Residente { get; set; }
     }
 
+    /// <summary>
+    /// Clase que representa un residente en el fraccionamiento.
+    /// </summary>
     public class Residente
     {
 
@@ -30,6 +36,9 @@ namespace WebApiSCAR.Models
 
     }
 
+    /// <summary>
+    /// Clase que representa un vehículo asociado a un residente.
+    /// </summary>
     public class Vehiculo
     {
         public int Id_Vehiculo { get; set; }
@@ -40,6 +49,9 @@ namespace WebApiSCAR.Models
         public Residente Residente { get; set; }
     }
 
+    /// <summary>
+    /// Clase que representa un invitado asociado a un residente.
+    /// </summary>
     public class Invitado
     {
         public int Id_Invitado { get; set; }
@@ -52,6 +64,9 @@ namespace WebApiSCAR.Models
         public Residente? Residente { get; set; }
     }
 
+    /// <summary>
+    /// Clase que representa un registro en la bitácora de accesos.
+    /// </summary>
     public class BitacoraRegistro
     {
         public int Id_Registro { get; set; }
@@ -63,12 +78,18 @@ namespace WebApiSCAR.Models
         public TipoAcceso Tipo { get; set; }
     }
 
+    /// <summary>
+    /// Clase que representa el estado de acceso (entrada o salida).
+    /// </summary>
     public enum EstadoAcceso
     {
         Entrada,
         Salida
     }
 
+    /// <summary>
+    /// Clase que representa el tipo de acceso (residente o invitado).
+    /// </summary>
     public enum TipoAcceso
     {
         Residente,

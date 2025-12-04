@@ -38,6 +38,7 @@ namespace WebApiSCAR.Controllers
             public string Password { get; set; }
         }
 
+        // POST: api/Users/auth/login
         [HttpPost("auth/login")]
         public async Task<ActionResult<User>> Login([FromBody] LoginModel request)
         {
